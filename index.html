@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'"
+    />
+    <title>Nystla – från samtal till tydligt projekt</title>
+    <meta
+      name="description"
+      content="Samla kundens ord, förstå behoven och hitta nästa steg med Nystla."
+    />
+    <link rel="icon" href="./nystla-favicon.ico" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap"
+    />
+    <link rel="stylesheet" href="./shell.css" />
+    <link rel="stylesheet" href="./homepage.css" />
+    <script src="./homepage.js" defer></script>
+  </head>
+  <body
+    ><div class="nh-page"
+      ><a href="#innehall" class="nh-skip">Hoppa till innehållet</a
+      ><header class="nh-header"
+        ><div class="nh-wrap nh-header-row"
+          ><a
+            class="nh-brand active"
+            aria-label="Nystla – startsida"
+            href="./"
+            data-status="active"
+            aria-current="page"
+            ><img
+              src="./nystla-knot.png"
+              alt=""
+              width="28"
+              height="28"
+              class="nh-knot"
+            /><span>Nystla</span></a
+          ><nav class="nh-nav" aria-label="Huvudmeny"
+            ><a href="#sa-fungerar-det">Så fungerar det</a
+            ><a href="#kontroll">Du har kontroll</a></nav
+          ><div class="nh-header-actions"
+            ><span class="nh-btn nh-btn-small nh-launch-notice"
+              >Kommer snart</span
+            ><button
+              class="nh-menu-btn"
+              type="button"
+              aria-expanded="false"
+              aria-controls="nh-mobile-menu"
+              aria-label="Öppna meny"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-menu"
+                aria-hidden="true"
+              >
+                <path d="M4 5h16"></path>
+                <path d="M4 12h16"></path>
+                <path d="M4 19h16"></path></svg></button></div></div
+        ><nav
+          id="nh-mobile-menu"
+          class="nh-mobile-menu"
+          aria-label="Mobilmeny"
+          hidden=""
+          ><div class="nh-wrap"
+            ><a href="#sa-fungerar-det">Så fungerar det</a
+            ><a href="#kontroll">Du har kontroll</a></div
+          ></nav
+        ></header
+      ><main id="innehall"
+        ><section class="nh-hero" aria-labelledby="h-hero"
+          ><div class="nh-wrap"
+            ><div class="nh-hero-copy"
+              ><p class="nh-eyebrow"
+                ><span></span>Från samtal till tydligt projekt</p
+              ><h1 id="h-hero"
+                >Bra samtal.<br /><span>Tydliga projekt.</span></h1
+              ><p class="nh-lead"
+                >Samla kundens ord, förstå behoven och hitta nästa steg. Nystla
+                hjälper dig att skapa ett projektunderlag du kan stå för.</p
+              ><div class="nh-cta-row"
+                ><span class="nh-btn nh-btn-primary nh-launch-notice"
+                  >Kommer snart</span
+                ><a href="#sa-fungerar-det" class="nh-text-link"
+                  >Upptäck hur
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="15"
+                    height="15"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-arrow-down"
+                    aria-hidden="true"
+                  >
+                    <path d="M12 5v14"></path>
+                    <path d="m19 12-7 7-7-7"></path></svg></a></div></div
+            ><div class="nh-scene nh-product-scene"
+              ><figure class="nh-product-window"
+                ><figcaption class="nh-window-bar"
+                  ><span class="nh-window-identity"
+                    ><img
+                      src="./nystla-knot.png"
+                      alt=""
+                      width="21"
+                      height="21"
+                      class="nh-knot"
+                    /><span>Nystla</span
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="12"
+                      height="12"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-chevron-right"
+                      aria-hidden="true"
+                    >
+                      <path d="m9 18 6-6-6-6"></path></svg
+                    ><span>Bokning</span></span
+                  ><span class="nh-example-label"
+                    >Exempelprojekt</span
+                  ></figcaption
+                ><div class="nh-workspace-preview"
+                  ><aside
+                    class="nh-window-sidebar"
+                    aria-label="Projektöversikt i exemplet"
+                    ><p class="nh-overline">Arbetsyta</p
+                    ><span class="nh-sidebar-item"
+                      ><svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="15"
+                        height="15"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-folder"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"
+                        ></path></svg
+                      >Projekt</span
+                    ><span class="nh-sidebar-item nh-sidebar-current"
+                      ><svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="15"
+                        height="15"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-message-square"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"
+                        ></path></svg
+                      >Samtal</span
+                    ><span class="nh-sidebar-item"
+                      ><svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="15"
+                        height="15"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-file-text"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+                        ></path>
+                        <path d="M14 2v5a1 1 0 0 0 1 1h5"></path>
+                        <path d="M10 9H8"></path>
+                        <path d="M16 13H8"></path>
+                        <path d="M16 17H8"></path></svg
+                      >Underlag</span
+                    ><div class="nh-sidebar-bottom"
+                      ><svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="13"
+                        height="13"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-lock-keyhole"
+                        aria-hidden="true"
+                      >
+                        <circle cx="12" cy="16" r="1"></circle>
+                        <rect x="3" y="10" width="18" height="12" rx="2"></rect>
+                        <path d="M7 10V7a5 5 0 0 1 10 0v3"></path></svg
+                      >Privat arbetsyta</div
+                    ></aside
+                  ><div class="nh-window-conversation"
+                    ><div class="nh-pane-heading"
+                      ><svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="14"
+                        height="14"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-message-square"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"
+                        ></path></svg
+                      ><span>Kundsamtal</span
+                      ><span
+                        class="nh-status-dot nh-mint nh-signal"
+                      ></span></div
+                    ><div class="nh-conversation"
+                      ><div class="nh-message nh-customer"
+                        ><p class="nh-meta"
+                          ><span>Kund</span><span>14:32</span></p
+                        ><p class="nh-written" style="--write-delay: 0s"
+                          ><span style="--word: 0">Vi<!-- --> </span
+                          ><span style="--word: 1">vill<!-- --> </span
+                          ><span style="--word: 2">att<!-- --> </span
+                          ><span style="--word: 3">det<!-- --> </span
+                          ><span style="--word: 4">ska<!-- --> </span
+                          ><span style="--word: 5">bli<!-- --> </span
+                          ><span style="--word: 6">enklare<!-- --> </span
+                          ><span style="--word: 7">att<!-- --> </span
+                          ><span style="--word: 8">boka<!-- --> </span
+                          ><span style="--word: 9">på<!-- --> </span
+                          ><span style="--word: 10">hemsidan.<!-- --> </span></p
+                        ></div
+                      ><div class="nh-message nh-reply nh-beat nh-beat-second"
+                        ><p class="nh-meta"><span>Du</span><span>14:33</span></p
+                        ><p class="nh-written" style="--write-delay: 1.1s"
+                          ><span style="--word: 0">Vad<!-- --> </span
+                          ><span style="--word: 1">är<!-- --> </span
+                          ><span style="--word: 2">det<!-- --> </span
+                          ><span style="--word: 3">som<!-- --> </span
+                          ><span style="--word: 4">blir<!-- --> </span
+                          ><span style="--word: 5">svårt<!-- --> </span
+                          ><span style="--word: 6">i<!-- --> </span
+                          ><span style="--word: 7">dag?<!-- --> </span></p
+                        ></div
+                      ><div class="nh-private-note nh-beat nh-beat-third"
+                        ><svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="16"
+                          height="16"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          class="lucide lucide-notebook-pen"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"
+                          ></path>
+                          <path d="M2 6h4"></path>
+                          <path d="M2 10h4"></path>
+                          <path d="M2 14h4"></path>
+                          <path d="M2 18h4"></path>
+                          <path
+                            d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+                          ></path></svg
+                        ><div
+                          ><p class="nh-meta">Bara för dig</p
+                          ><p
+                            >Undersök var i bokningen kunderna fastnar.</p
+                          ></div
+                        ></div
+                      ></div
+                    ><p class="nh-conversation-footer"
+                      >Kundens ord och dina tankar. På samma plats.</p
+                    ></div
+                  ><div class="nh-window-draft"
+                    ><div class="nh-draft-content"
+                      ><div class="nh-draft-heading"
+                        ><span class="nh-overline">Projektunderlag</span
+                        ><span class="nh-status">Utkast</span></div
+                      ><h3>Bokning på hemsidan</h3
+                      ><p class="nh-draft-intro"
+                        >Det vi vet. Det vi behöver förstå.</p
+                      ><div class="nh-draft-item nh-beat nh-beat-second"
+                        ><span class="nh-status-dot nh-mint"></span
+                        ><div
+                          ><p class="nh-item-label">Behov</p
+                          ><h4>Göra det enklare att boka</h4
+                          ><span class="nh-source-chip"
+                            ><svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="11"
+                              height="11"
+                              viewBox="0 0 24 24"
+                              fill="none"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                              class="lucide lucide-quote"
+                              aria-hidden="true"
+                            >
+                              <path
+                                d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                              ></path>
+                              <path
+                                d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                              ></path></svg
+                            >Kundens ord · 14:32</span
+                          ></div
+                        ><svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="15"
+                          height="15"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          class="lucide lucide-check nh-mint-text"
+                          aria-hidden="true"
+                        >
+                          <path d="M20 6 9 17l-5-5"></path></svg></div
+                      ><div class="nh-draft-item nh-beat nh-beat-third"
+                        ><span class="nh-status-dot nh-amber"></span
+                        ><div
+                          ><p class="nh-item-label">Öppen fråga</p
+                          ><h4>Var uppstår problemen?</h4
+                          ><p class="nh-item-detail"
+                            >Att utforska i nästa samtal.</p
+                          ></div
+                        ></div
+                      ><div class="nh-draft-item nh-beat nh-beat-fourth"
+                        ><span class="nh-status-dot nh-unset"></span
+                        ><div
+                          ><p class="nh-item-label">Omfattning</p
+                          ><h4>Inte beslutad ännu</h4
+                          ><p class="nh-item-detail"
+                            >Du avgör vad som ska ingå.</p
+                          ></div
+                        ></div
+                      ></div
+                    ></div
+                  ></div
+                ></figure
+              ></div
+            ><div class="nh-principles"
+              ><span
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-lock-keyhole"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="16" r="1"></circle>
+                  <rect x="3" y="10" width="18" height="12" rx="2"></rect>
+                  <path d="M7 10V7a5 5 0 0 1 10 0v3"></path></svg
+                >En privat arbetsyta</span
+              ><span
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-quote"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                  ></path>
+                  <path
+                    d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                  ></path></svg
+                >Källan finns kvar</span
+              ><span
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-check"
+                  aria-hidden="true"
+                >
+                  <path d="M20 6 9 17l-5-5"></path></svg
+                >Du fattar besluten</span
+              ></div
+            ></div
+          ></section
+        ><section
+          id="sa-fungerar-det"
+          class="nh-story nh-wrap"
+          aria-labelledby="h-workflow"
+          ><div class="nh-section-intro"
+            ><p class="nh-eyebrow">Utrymme att förstå</p
+            ><h2 id="h-workflow"
+              >Mindre att hålla i huvudet.<br /><span
+                >Mer plats för det viktiga.</span
+              ></h2
+            ></div
+          ><article
+            class="nh-feature nh-feature-conversation"
+            aria-labelledby="h-conversation"
+            ><div class="nh-feature-copy"
+              ><p class="nh-eyebrow">Samla samtalet</p
+              ><h3 id="h-conversation"
+                >Var med i samtalet.<br /><span>Behåll sammanhanget.</span></h3
+              ><p
+                >Kundens ord, dina anteckningar och material får en gemensam
+                plats. Så att du kan lyssna nu och hitta tillbaka senare.</p
+              ><p class="nh-feature-aside"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-notebook-pen"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"
+                  ></path>
+                  <path d="M2 6h4"></path>
+                  <path d="M2 10h4"></path>
+                  <path d="M2 14h4"></path>
+                  <path d="M2 18h4"></path>
+                  <path
+                    d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+                  ></path></svg
+                >Dina tankar hålls isär från kundens ord.</p
+              ></div
+            ><div class="nh-scene nh-detail-scene nh-conversation-detail"
+              ><div class="nh-detail-heading"
+                ><span class="nh-icon-tile"
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-message-square"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"
+                    ></path></svg></span
+                ><div
+                  ><p>Samtalet, samlat.</p><span>Bokning på hemsidan</span></div
+                ></div
+              ><div class="nh-conversation"
+                ><div class="nh-message nh-customer"
+                  ><p class="nh-meta"><span>Kund</span><span>14:32</span></p
+                  ><p class="nh-written" style="--write-delay: 0s"
+                    ><span style="--word: 0">Vi<!-- --> </span
+                    ><span style="--word: 1">vill<!-- --> </span
+                    ><span style="--word: 2">att<!-- --> </span
+                    ><span style="--word: 3">det<!-- --> </span
+                    ><span style="--word: 4">ska<!-- --> </span
+                    ><span style="--word: 5">bli<!-- --> </span
+                    ><span style="--word: 6">enklare<!-- --> </span
+                    ><span style="--word: 7">att<!-- --> </span
+                    ><span style="--word: 8">boka<!-- --> </span
+                    ><span style="--word: 9">på<!-- --> </span
+                    ><span style="--word: 10">hemsidan.<!-- --> </span></p
+                  ></div
+                ><div class="nh-message nh-reply nh-beat nh-beat-second"
+                  ><p class="nh-meta"><span>Du</span><span>14:33</span></p
+                  ><p class="nh-written" style="--write-delay: 1.1s"
+                    ><span style="--word: 0">Vad<!-- --> </span
+                    ><span style="--word: 1">är<!-- --> </span
+                    ><span style="--word: 2">det<!-- --> </span
+                    ><span style="--word: 3">som<!-- --> </span
+                    ><span style="--word: 4">blir<!-- --> </span
+                    ><span style="--word: 5">svårt<!-- --> </span
+                    ><span style="--word: 6">i<!-- --> </span
+                    ><span style="--word: 7">dag?<!-- --> </span></p
+                  ></div
+                ><div class="nh-message nh-customer nh-beat nh-beat-third"
+                  ><p class="nh-meta"><span>Kund</span><span>14:34</span></p
+                  ><p>Många ringer oss för att de inte hittar rätt.</p></div
+                ><div class="nh-private-note nh-beat nh-beat-third"
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-notebook-pen"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"
+                    ></path>
+                    <path d="M2 6h4"></path>
+                    <path d="M2 10h4"></path>
+                    <path d="M2 14h4"></path>
+                    <path d="M2 18h4"></path>
+                    <path
+                      d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+                    ></path></svg
+                  ><div
+                    ><p class="nh-meta">Bara för dig</p
+                    ><p>Undersök var i bokningen kunderna fastnar.</p></div
+                  ></div
+                ></div
+              ></div
+            ></article
+          ><article
+            class="nh-feature nh-feature-question"
+            aria-labelledby="h-question"
+            ><div class="nh-feature-copy"
+              ><p class="nh-eyebrow">Nysta fram behoven</p
+              ><h3 id="h-question"
+                >Det viktiga finns ofta<br /><span>i nästa fråga.</span></h3
+              ><p
+                >Nystla hjälper dig att se vad som behöver utforskas. Förslag på
+                följdfrågor tar avstamp i samtalet, så att du kan komma närmare
+                det kunden behöver.</p
+              ><p class="nh-feature-aside"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-lightbulb"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"
+                  ></path>
+                  <path d="M9 18h6"></path>
+                  <path d="M10 22h4"></path></svg
+                >Ett stöd för din nyfikenhet. Du leder samtalet.</p
+              ></div
+            ><div class="nh-scene nh-detail-scene nh-question-detail"
+              ><div class="nh-context-quote"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-quote"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                  ></path>
+                  <path
+                    d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                  ></path></svg
+                ><p>”Vi vill att det ska bli enklare att boka på hemsidan.”</p
+                ><span>Kundens ord</span></div
+              ><div class="nh-question-card nh-beat nh-beat-second"
+                ><div class="nh-question-label"
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-lightbulb"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"
+                    ></path>
+                    <path d="M9 18h6"></path>
+                    <path d="M10 22h4"></path></svg
+                  ><span>Förslag till nästa fråga</span></div
+                ><p class="nh-written" style="--write-delay: 0.8s"
+                  ><span style="--word: 0">Vilka<!-- --> </span
+                  ><span style="--word: 1">steg<!-- --> </span
+                  ><span style="--word: 2">i<!-- --> </span
+                  ><span style="--word: 3">bokningen<!-- --> </span
+                  ><span style="--word: 4">är<!-- --> </span
+                  ><span style="--word: 5">svåra<!-- --> </span
+                  ><span style="--word: 6">i<!-- --> </span
+                  ><span style="--word: 7">dag?<!-- --> </span></p
+                ><div class="nh-question-context"
+                  ><span class="nh-status-dot nh-amber"></span
+                  ><span>Fördjupar behovet av enklare bokning</span></div
+                ></div
+              ><p class="nh-detail-note"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="14"
+                  height="14"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-check"
+                  aria-hidden="true"
+                >
+                  <path d="M20 6 9 17l-5-5"></path></svg
+                >Du väljer om och när frågan ställs.</p
+              ></div
+            ></article
+          ></section
+        ><section id="kontroll" class="nh-control" aria-labelledby="h-control"
+          ><div class="nh-wrap nh-control-layout"
+            ><div class="nh-control-copy"
+              ><p class="nh-eyebrow">Tydlighet hela vägen</p
+              ><h2 id="h-control"
+                >Ett underlag.<br /><span>Med något bakom.</span></h2
+              ><p
+                >Se var en uppgift kommer ifrån innan du gör den till en del av
+                projektet. Det som är sagt, föreslaget och bestämt har varsin
+                plats.</p
+              ><ul class="nh-origins"
+                ><li class="nh-origin-customer"
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="17"
+                    height="17"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-message-square"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"
+                    ></path></svg
+                  ><div
+                    ><h3>Kundens ord</h3
+                    ><p>Det kunden faktiskt har sagt.</p></div
+                  ></li
+                ><li class="nh-origin-notes"
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="17"
+                    height="17"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-notebook-pen"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"
+                    ></path>
+                    <path d="M2 6h4"></path>
+                    <path d="M2 10h4"></path>
+                    <path d="M2 14h4"></path>
+                    <path d="M2 18h4"></path>
+                    <path
+                      d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"
+                    ></path></svg
+                  ><div
+                    ><h3>Dina anteckningar</h3
+                    ><p>Dina tankar, i ett eget lager.</p></div
+                  ></li
+                ><li class="nh-origin-suggestions"
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="17"
+                    height="17"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-lightbulb"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"
+                    ></path>
+                    <path d="M9 18h6"></path>
+                    <path d="M10 22h4"></path></svg
+                  ><div
+                    ><h3>AI-förslag</h3
+                    ><p>Hjälp att komma vidare, inget facit.</p></div
+                  ></li
+                ><li class="nh-origin-decisions"
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="17"
+                    height="17"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-check"
+                    aria-hidden="true"
+                  >
+                    <path d="M20 6 9 17l-5-5"></path></svg
+                  ><div
+                    ><h3>Dina beslut</h3
+                    ><p>Det du har granskat och valt.</p></div
+                  ></li
+                ></ul
+              ></div
+            ><div class="nh-scene nh-source-detail"
+              ><div class="nh-evidence-sheet"
+                ><div class="nh-evidence-bar"
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-file-text"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"
+                    ></path>
+                    <path d="M14 2v5a1 1 0 0 0 1 1h5"></path>
+                    <path d="M10 9H8"></path>
+                    <path d="M16 13H8"></path>
+                    <path d="M16 17H8"></path></svg
+                  ><span>Projektunderlag</span
+                  ><span class="nh-status">Ogranskat</span></div
+                ><div class="nh-evidence-body"
+                  ><p class="nh-overline">Identifierat behov</p
+                  ><h3>En enklare väg till bokning.</h3
+                  ><p>Kunden vill göra det lättare att boka på hemsidan.</p
+                  ><div class="nh-evidence-source"
+                    ><p class="nh-source-label"
+                      ><svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="14"
+                        height="14"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-quote"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                        ></path>
+                        <path
+                          d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"
+                        ></path></svg
+                      >Tillbaka till källan</p
+                    ><blockquote
+                      >”Vi vill att det ska bli enklare att boka på
+                      hemsidan.”</blockquote
+                    ><div class="nh-evidence-byline"
+                      ><span class="nh-avatar" aria-hidden="true">K</span
+                      ><span>Kund · Samtal om bokning</span
+                      ><span>14:32</span></div
+                    ></div
+                  ><p class="nh-evidence-foot"
+                    ><svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="13"
+                      height="13"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-lock-keyhole"
+                      aria-hidden="true"
+                    >
+                      <circle cx="12" cy="16" r="1"></circle>
+                      <rect x="3" y="10" width="18" height="12" rx="2"></rect>
+                      <path d="M7 10V7a5 5 0 0 1 10 0v3"></path></svg
+                    >Inget blir ett beslut automatiskt.</p
+                  ></div
+                ></div
+              ></div
+            ></div
+          ></section
+        ><section class="nh-end" aria-labelledby="h-end"
+          ><div class="nh-wrap nh-end-inner"
+            ><img
+              src="./nystla-knot.png"
+              alt=""
+              width="42"
+              height="42"
+              class="nh-knot"
+            /><p class="nh-eyebrow">Från första ordet till nästa steg</p
+            ><h2 id="h-end">Låt projektet<br /><span>börja klarna.</span></h2
+            ><p>AI hjälper till att nysta. Du avgör vad som gäller.</p
+            ><span class="nh-btn nh-btn-primary nh-launch-notice"
+              >Kommer snart</span
+            ></div
+          ></section
+        ></main
+      ><footer class="nh-footer"
+        ><div class="nh-wrap nh-footer-row"
+          ><a
+            class="nh-brand active"
+            href="./"
+            data-status="active"
+            aria-current="page"
+            ><img
+              src="./nystla-knot.png"
+              alt=""
+              width="24"
+              height="24"
+              class="nh-knot"
+            /><span>Nystla</span></a
+          ><p>Från samtal till tydligt projekt.</p
+          ><a href="#innehall" class="nh-foot-link"
+            >Till toppen
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="13"
+              height="13"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-arrow-right"
+              aria-hidden="true"
+            >
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path></svg></a></div></footer></div
+  ></body>
+</html>
